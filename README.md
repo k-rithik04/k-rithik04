@@ -17,5 +17,7 @@ Computer Science Undergraduate at University of Kelaniya.
 
 ### 🤝 Let's Connect
 - [LinkedIn](https://www.linkedin.com/in/krithik04)
+- [YouTube](https://www.youtube.com/@k_rithik04)
+- [Instagram](https://www.instagram.com/k_rithik04/)
 - [GitHub](https://github.com/k-rithik04)
 - [Email](mailto:krithikaliyanage04@gmail.com)
