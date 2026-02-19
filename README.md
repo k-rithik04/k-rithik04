@@ -16,6 +16,6 @@ Computer Science Undergraduate at University of Kelaniya.
 - ⚡ **Fun Fact:** I actually enjoy solving complex math problems for fun.
 
 ### 🤝 Let's Connect
-- [LinkedIn](https://linkedin.com/in/your-profile-here)
+- [LinkedIn](https://www.linkedin.com/in/krithik04)
 - [GitHub](https://github.com/k-rithik04)
-- [Email](mailto:your.email@example.com)
+- [Email](mailto:krithikaliyanage04@gmail.com)
