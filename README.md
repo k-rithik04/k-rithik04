@@ -8,7 +8,7 @@ Computer Science Undergraduate at University of Kelaniya.
 
 ### 🛠️ Tech Stack
 - **Languages:** Python, C/C++, JavaScript
-- **Web:** React, Node.js
+- **Web:** React, Node.js, Three.js
 
 ### 🚀 Projects & Learning
 - 🔭 **Currently:** Building open-source utilities.
